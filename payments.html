@@ -1,101 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Secure Payments - Smith Data</title>
-    <meta name="description" content="Securely pay for Smith Data analytics services and manage monthly subscriptions using Stripe.">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <style>
-        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; color: #333; }
-        .header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
-        .payment-container { padding: 40px 16px; max-width: 1000px; }
-        .payment-option { text-align: center; background: white; border: 1px solid #dee2e6; border-radius: 12px; padding: 28px 20px; height: 100%; }
-        .payment-option .btn { min-width: 160px; }
-        .footer { background: #2c3e50; color: white; padding: 20px; text-align: center; margin-top: 40px; }
-        nav a { display: inline-block; margin: 4px 6px; }
-    </style>
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RL8FW4GXSW"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-RL8FW4GXSW');
-    </script>
-</head>
-<body>
-<header style="text-align: center; padding: 20px;">
-    <img src="https://raw.githubusercontent.com/KameishaSmithData/smithdata.github.io/refs/heads/main/Smith%20Data%20Logo.webp" alt="Smith Data - Data Analytics &amp; Business Intelligence Solutions" width="250" style="max-width:100%;">
-</header>
-<nav aria-label="Main navigation" style="display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; padding: 10px 20px;">
-    <div>
-        <a href="index.html">Home</a>
-        <a href="blog.html">Blog</a>
-        <a href="resources.html">Resources</a>
-        <a href="payments.html" aria-current="page">Payments</a>
-        <a href="contact.html">Contact</a>
-    </div>
-</nav>
-<div class="header">
-    <h1>Secure Payments</h1>
-    <p>Select your approved service or manage an existing subscription securely with Stripe.</p>
-</div>
-<main class="container payment-container">
-    <section class="text-center mb-5">
-        <h2 class="h3">New project?</h2>
-        <p>Please complete the project intake form and confirm your scope and price before paying.</p>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSez99lrJ1na2JC-KrsowkXwY-Xw-pPZDgxONX-w4i460Pzelg/viewform" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Start Your Project</a>
-    </section>
-    <h2 class="h3 text-center mb-4">Choose a Payment Option</h2>
-    <div class="row g-3">
-        <div class="col-md-6">
-            <section class="payment-option">
-                <h3 class="h5">Individual Data Service</h3>
-                <p class="fs-3 fw-bold mb-1">$99</p>
-                <p class="text-muted">One-time payment</p>
-                <p>One agreed-upon data analytics service.</p>
-                <a class="btn btn-primary" href="https://buy.stripe.com/14AcN4bGj7Zw9VQ67f5J602">Pay $99</a>
-            </section>
-        </div>
-        <div class="col-md-6">
-            <section class="payment-option">
-                <h3 class="h5">Standard Monthly Package</h3>
-                <p class="fs-3 fw-bold mb-1">$350<span class="fs-6 fw-normal"> / month</span></p>
-                <p class="text-muted">Recurring monthly subscription</p>
-                <p>Up to four agreed-upon data analytics services per month.</p>
-                <a class="btn btn-primary" href="https://buy.stripe.com/cNi4gyh0D7Zwec653b5J604">Subscribe to Standard</a>
-            </section>
-        </div>
-        <div class="col-md-6">
-            <section class="payment-option">
-                <h3 class="h5">Premium Monthly Package</h3>
-                <p class="fs-3 fw-bold mb-1">$725<span class="fs-6 fw-normal"> / month</span></p>
-                <p class="text-muted">Recurring monthly subscription</p>
-                <p>Up to eight agreed-upon data analytics services per month.</p>
-                <a class="btn btn-primary" href="https://buy.stripe.com/6oUfZgaCf3Jg9VQ53b5J606">Subscribe to Premium</a>
-            </section>
-        </div>
-        <div class="col-md-6">
-            <section class="payment-option">
-                <h3 class="h5">Custom Project Payment</h3>
-                <p class="fs-3 fw-bold mb-1">Agreed amount</p>
-                <p class="text-muted">One-time payment ($10&ndash;$10,000)</p>
-                <p>For approved custom projects, deposits, or outstanding balances.</p>
-                <a class="btn btn-primary" href="https://buy.stripe.com/8x2dR8bGj4Nk8RMcvD5J603">Enter Payment Amount</a>
-            </section>
-        </div>
-    </div>
-    <p class="text-center text-muted mt-3">Monthly subscriptions renew automatically until canceled. Applicable taxes may be calculated at checkout.</p>
-    <section class="payment-option mt-4">
-        <h2 class="h4">Existing customers</h2>
-        <p>Manage your subscription, payment methods and invoices in the secure customer portal.</p>
-        <a class="btn btn-outline-primary" href="https://billing.stripe.com/p/login/28EfZgh0DbbI4BweDL5J600">Manage My Subscription</a>
-    </section>
-</main>
-<footer class="footer">
-    <p>Contact: <a href="mailto:contact@smithdata.org" class="text-white">contact@smithdata.org</a></p>
-    <p>&copy; 2026 Smith Data. All Rights Reserved.</p>
-</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Secure Payments - Smith Data</title><meta name="description" content="Secure Stripe payments and subscription management for Smith Data."><link rel="icon" href="Smith%20Data%20Logo.webp"><link rel="stylesheet" href="site.css">
+
+<link rel="canonical" href="https://smithdata.org/payments.html">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RL8FW4GXSW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RL8FW4GXSW');
+</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="index.html"><img src="Smith%20Data%20Logo.webp" alt="" width="52" height="52"><span>SMITH DATA<small>Analytics with a Higher Calling</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="government-contracting.html">Government contracting</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="resources.html">Resources</a><a href="blog.html">Blog</a><a href="payments.html" aria-current="page">Payments</a><a href="contact.html">Contact</a></nav></div></header><main id="main"><section class="page-hero"><div class="wrap"><h1>Secure payments</h1><p>Choose your agreed service or custom payment. Checkout is hosted by Stripe.</p></div></section>
+<section class="section wrap"><div class="section-heading"><h2>Choose your payment option</h2><p>Confirm your project scope and price with Smith Data before payment.</p></div>
+<div class="tile"><h3>New project?</h3><p>Complete the project intake form and confirm your scope and price before paying.</p><a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSez99lrJ1na2JC-KrsowkXwY-Xw-pPZDgxONX-w4i460Pzelg/viewform">Start Your Project</a></div><div class="grid payment-grid"><article class="tile payment-tile"><h3>Individual Data Service</h3><div class="price">$99</div><p>One agreed service request. One-time payment.</p><a class="button primary" href="https://buy.stripe.com/14AcN4bGj7Zw9VQ67f5J602" aria-label="Secure checkout: Individual Data Service">Continue to Stripe</a></article><article class="tile payment-tile"><h3>Standard Monthly Package</h3><div class="price">$350 <small>/ month</small></div><p>Up to 4 agreed services per month. Recurring subscription.</p><a class="button primary" href="https://buy.stripe.com/cNi4gyh0D7Zwec653b5J604" aria-label="Secure checkout: Standard Monthly Package">Continue to Stripe</a></article><article class="tile payment-tile"><h3>Premium Monthly Package</h3><div class="price">$725 <small>/ month</small></div><p>Up to 8 agreed services per month. Recurring subscription.</p><a class="button primary" href="https://buy.stripe.com/6oUfZgaCf3Jg9VQ53b5J606" aria-label="Secure checkout: Premium Monthly Package">Continue to Stripe</a></article><article class="tile payment-tile"><h3>Custom Payment</h3><div class="price">Agreed amount</div><p>Enter the agreed project amount ($10–$10,000) directly on Stripe.</p><a class="button primary" href="https://buy.stripe.com/8x2dR8bGj4Nk8RMcvD5J603" aria-label="Secure checkout: Custom Payment">Continue to Stripe</a></article></div><p class="terms">Monthly subscriptions renew automatically until canceled. Applicable taxes may be calculated at checkout.</p><div class="tile"><h3>Existing customers</h3><p>Manage your subscription, payment methods and invoices.</p><a class="button primary" href="https://billing.stripe.com/p/login/28EfZgh0DbbI4BweDL5J600">Manage My Subscription</a></div><p class="terms">Questions about your project? <a href="mailto:contact@smithdata.org">Contact Smith Data</a>.</p></section></main><footer class="site-footer"><div class="wrap footer-grid"><div><strong>Smith Data</strong><p>Analytics with a Higher Calling.</p></div><div><a href="mailto:contact@smithdata.org">contact@smithdata.org</a><br><a href="https://github.com/KameishaSmithData">GitHub</a> · <a href="https://www.linkedin.com/in/kameisha-smith-989456177/">LinkedIn</a></div><small>© 2025–2026 Smith Data. All rights reserved.</small></div></footer><script src="site.js" defer></script></body></html>
